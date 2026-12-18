@@ -1,0 +1,6 @@
+import {meta} from '@/lib/seo';import {getProducts} from '@/lib/db';import {STOCK} from '@/lib/photos';import PageHero from '@/components/layout/PageHero';import ProductCatalogue from '@/components/products/ProductCatalogue';import Cta from '@/components/layout/Cta'
+export const metadata=meta('Products | Electronics, Gadgets & Solar Equipment | Hightech Fusion Dynamic','Enquire about electronics, gadgets, solar panels, batteries and inverters from Hightech Fusion Dynamic. Request a price on WhatsApp.','/products')
+export const revalidate=60
+export default async function Products(){const list=await getProducts()
+ return <><PageHero h1="Products and gadgets" lead="Electronics, gadgets and solar equipment. Prices and availability are confirmed directly with you." bg={20} crumbs={[['Products','/products']]}/>
+ <section className="sec"><div className="wrap"><ProductCatalogue products={list}/><p className="mt-10 text-center text-sm text-mute">Prices are shown only where confirmed. Gadget images are illustrative stock photos by <a className="underline" href={STOCK.gadgets.url}>Sayan Majhi</a> and <a className="underline" href={STOCK.desk.url}>Oscar Nilsson</a> on Unsplash.</p></div></section><Cta h="Can’t see what you need?" t="Send us the product name or a photo and we will check for you." msg="Hello Hightech Fusion Dynamic, I am looking for a product."/></>}

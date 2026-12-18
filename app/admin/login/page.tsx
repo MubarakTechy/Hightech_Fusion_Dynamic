@@ -1,0 +1,6 @@
+'use client'
+import {useActionState} from 'react';import Image from 'next/image';import {loginAction} from '../actions';import {Button} from '@/components/ui/button'
+export default function Login(){const [st,act,p]=useActionState(loginAction,{} as {error?:string})
+ return <div className="grid min-h-screen place-items-center bg-navy p-5"><form action={act} className="w-full max-w-sm space-y-4 rounded-[28px] bg-white p-8"><Image src="/images/mark.webp" width={56} height={56} alt="" className="rounded-2xl"/><h1 className="font-display text-3xl font-bold">Admin sign in</h1>
+ <label className="block text-sm font-semibold">Email<input name="email" type="email" autoComplete="username" className="field"/></label><label className="block text-sm font-semibold">Password<input name="password" type="password" required autoComplete="current-password" className="field"/></label>
+ {st.error&&<p role="alert" className="text-sm font-medium text-[#b3261e]">{st.error}</p>}<Button type="submit" disabled={p} className="w-full">{p?'Signing in...':'Sign in'}</Button><p className="text-xs text-mute">With Supabase configured, sign in with an admin user (app_metadata.role = admin). Otherwise use the ADMIN_PASSWORD from your environment; the email field is ignored.</p></form></div>}

@@ -1,0 +1,178 @@
+[
+ {
+  "id": 0,
+  "src": "/images/p0.webp",
+  "w": 960,
+  "h": 1203,
+  "alt": "Stacked solar storage battery racks at a testing and staging area",
+  "cat": "eq"
+ },
+ {
+  "id": 1,
+  "src": "/images/p1.webp",
+  "w": 960,
+  "h": 1280,
+  "alt": "Technicians installing solar panels on a tiled roof",
+  "cat": "roof"
+ },
+ {
+  "id": 2,
+  "src": "/images/p2.webp",
+  "w": 762,
+  "h": 1019,
+  "alt": "Mounting rails fitted on a residential roof ahead of solar panel installation",
+  "cat": "roof"
+ },
+ {
+  "id": 3,
+  "src": "/images/p3.webp",
+  "w": 762,
+  "h": 1019,
+  "alt": "Wall-mounted solar inverters with battery units installed indoors",
+  "cat": "inv"
+ },
+ {
+  "id": 4,
+  "src": "/images/p4.webp",
+  "w": 960,
+  "h": 1280,
+  "alt": "Electrician laying electrical conduit in a reinforced concrete slab",
+  "cat": "elec"
+ },
+ {
+  "id": 5,
+  "src": "/images/p5.webp",
+  "w": 720,
+  "h": 962,
+  "alt": "Completed solar panel array on a residential roof",
+  "cat": "roof"
+ },
+ {
+  "id": 6,
+  "src": "/images/p6.webp",
+  "w": 960,
+  "h": 1280,
+  "alt": "Installer fixing solar panels on a house roof from a scaffold ladder",
+  "cat": "roof"
+ },
+ {
+  "id": 7,
+  "src": "/images/p7.webp",
+  "w": 960,
+  "h": 1280,
+  "alt": "Distribution board with circuit breakers and wiring",
+  "cat": "elec"
+ },
+ {
+  "id": 8,
+  "src": "/images/p8.webp",
+  "w": 720,
+  "h": 842,
+  "alt": "Large solar inverter and battery bank installation with technicians",
+  "cat": "inv"
+ },
+ {
+  "id": 9,
+  "src": "/images/p9.webp",
+  "w": 762,
+  "h": 1019,
+  "alt": "Lithium solar battery unit installed in a building",
+  "cat": "inv"
+ },
+ {
+  "id": 10,
+  "src": "/images/p10.webp",
+  "w": 762,
+  "h": 1019,
+  "alt": "Solar inverters, distribution boxes and batteries installed in a utility room",
+  "cat": "inv"
+ },
+ {
+  "id": 11,
+  "src": "/images/p11.webp",
+  "w": 960,
+  "h": 1280,
+  "alt": "Team lifting a solar panel onto a pitched roof",
+  "cat": "roof"
+ },
+ {
+  "id": 12,
+  "src": "/images/p12.webp",
+  "w": 762,
+  "h": 1019,
+  "alt": "Hybrid solar inverter with battery cabinet and protection box on a wall",
+  "cat": "inv"
+ },
+ {
+  "id": 13,
+  "src": "/images/p13.webp",
+  "w": 960,
+  "h": 1280,
+  "alt": "Installers securing solar panels on a shingle roof",
+  "cat": "roof"
+ },
+ {
+  "id": 14,
+  "src": "/images/p14.webp",
+  "w": 1280,
+  "h": 960,
+  "alt": "Completed rooftop solar array on a metal roof with site team",
+  "cat": "roof"
+ },
+ {
+  "id": 15,
+  "src": "/images/p15.webp",
+  "w": 1280,
+  "h": 960,
+  "alt": "Installers mounting solar panels on a metal roof",
+  "cat": "roof"
+ },
+ {
+  "id": 16,
+  "src": "/images/p16.webp",
+  "w": 1050,
+  "h": 1400,
+  "alt": "Technician working inside a heavy-duty breaker and busbar panel",
+  "cat": "elec"
+ },
+ {
+  "id": 17,
+  "src": "/images/p17.webp",
+  "w": 780,
+  "h": 1040,
+  "alt": "Wall-mounted solar inverter with distribution box in an installed system",
+  "cat": "inv"
+ },
+ {
+  "id": 18,
+  "src": "/images/p18.webp",
+  "w": 1050,
+  "h": 1400,
+  "alt": "Electrical control panel with meters, indicator lights and breakers",
+  "cat": "elec"
+ },
+ {
+  "id": 19,
+  "src": "/images/p19.webp",
+  "w": 1050,
+  "h": 1400,
+  "alt": "Three-phase breaker panel with busbar connections",
+  "cat": "elec"
+ },
+ {
+  "id": 20,
+  "src": "/images/p20.webp",
+  "w": 720,
+  "h": 960,
+  "alt": "Pallets of monocrystalline solar panels in storage",
+  "cat": "eq"
+ },
+ {
+  "id": 21,
+  "src": "/images/p21.webp",
+  "w": 499,
+  "h": 1280,
+  "alt": "Compact inverter and battery installed on a wall beside a meter board",
+  "cat": "inv"
+ }
+]

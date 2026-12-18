@@ -1,0 +1,5 @@
+import {meta} from '@/lib/seo';import PageHero from '@/components/layout/PageHero';import Estimator from '@/components/solar/Estimator';import EnergyDashboard from '@/components/solar/EnergyDashboard'
+export const metadata=meta('Solar Estimator | Size an Inverter, Battery & Panels | Hightech Fusion Dynamic','Free interactive solar system estimator: list your appliances to get an indicative inverter, battery and solar panel size. Then request a professional assessment.','/solar-estimator')
+export default function Page(){return <><PageHero h1="Solar system estimator" lead="List your appliances and get an indicative inverter, battery and panel size. A starting point, not a final design." bg={5} crumbs={[['Solar estimator','/solar-estimator']]}/>
+ <section className="sec bg-mist"><div className="wrap"><Estimator/></div></section>
+ <section className="sec bg-navy text-white"><div className="wrap"><h2 className="h2 mb-4">Energy flow demonstration</h2><p className="mb-10 max-w-[58ch] text-silver">An illustrative simulation of how a solar system moves energy. Not connected to real equipment.</p><EnergyDashboard/></div></section></>}

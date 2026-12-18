@@ -1,0 +1,6 @@
+import type { Config } from 'tailwindcss'
+export default { content:['./app/**/*.{ts,tsx}','./components/**/*.{ts,tsx}'],
+ theme:{extend:{fontFamily:{display:['"Space Grotesk Variable"','system-ui','sans-serif'],sans:['"Inter Variable"','system-ui','sans-serif']},
+ colors:{navy:{DEFAULT:'#050a24',2:'#0b1450',3:'#101c6b'},brand:'#2f6bff',cyan:{DEFAULT:'#22d3ee'},vio:'#7c3aed',mag:'#d946ef',silver:'#c9d2e3',mist:'#f3f6fc',ink:'#0b1130',mute:'#525b7d'},
+ keyframes:{rise:{'0%':{opacity:'0',transform:'translateY(28px)'},'100%':{opacity:'1',transform:'none'}},kb:{'0%':{transform:'scale(1.02)'},'100%':{transform:'scale(1.14)'}},marq:{to:{transform:'translateX(-50%)'}},float:{'0%,100%':{transform:'translateY(0)'},'50%':{transform:'translateY(-10px)'}},scan:{'0%':{top:'0%'},'100%':{top:'100%'}},pulse2:{'0%,100%':{opacity:'.35'},'50%':{opacity:'.7'}},'acc-down':{from:{height:'0'},to:{height:'var(--radix-accordion-content-height)'}},'acc-up':{from:{height:'var(--radix-accordion-content-height)'},to:{height:'0'}}},
+ animation:{rise:'rise .9s cubic-bezier(.2,.7,.2,1) both',kb:'kb 18s ease-in-out infinite alternate',marq:'marq 38s linear infinite',float:'float 6s ease-in-out infinite',scan:'scan 5s linear infinite',pulse2:'pulse2 4s ease-in-out infinite'}}},plugins:[] } satisfies Config

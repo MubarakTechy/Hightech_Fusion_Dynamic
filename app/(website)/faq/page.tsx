@@ -1,0 +1,4 @@
+import {meta} from '@/lib/seo';import {FAQS} from '@/lib/content';import PageHero from '@/components/layout/PageHero';import FaqList from '@/components/layout/FaqList';import Cta from '@/components/layout/Cta'
+export const metadata=meta('FAQ | Solar, Electrical & Gadget Questions | Hightech Fusion Dynamic','Answers to common questions about solar installation, inverters, batteries, electrical engineering, gadgets, products and quotations.','/faq')
+export default function Page(){const g=Array.from(new Set(FAQS.map(f=>f.group)))
+ return <><PageHero h1="Frequently asked questions" lead="Quick answers about our services, products and quotations." bg={2} crumbs={[['FAQ','/faq']]}/><section className="sec"><div className="wrap max-w-3xl space-y-12">{g.map(x=><div key={x}><h2 className="mb-2 font-display text-2xl font-bold">{x}</h2><FaqList items={FAQS.filter(f=>f.group===x)}/></div>)}</div></section><Cta/></>}

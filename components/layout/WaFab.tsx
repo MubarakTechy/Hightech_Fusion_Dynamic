@@ -1,0 +1,2 @@
+import {MessageCircle} from 'lucide-react';import {waLink} from '@/lib/site'
+export default function WaFab(){return <a href={waLink('Hello Hightech Fusion Dynamic, I have an enquiry.')} target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp" className="fixed bottom-[18px] right-[18px] z-[55] flex items-center gap-2 rounded-full bg-[#1fa855] p-3.5 font-bold text-white shadow-xl transition hover:scale-105 sm:px-[18px]"><MessageCircle className="h-6 w-6"/><span className="hidden sm:inline">Chat with us</span></a>}

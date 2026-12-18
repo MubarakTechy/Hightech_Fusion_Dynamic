@@ -1,0 +1,4 @@
+import type {Metadata} from 'next';import {SITE} from './site'
+export const meta=(title:string,description:string,path:string,image='/images/og.jpg'):Metadata=>({title:{absolute:title},description,alternates:{canonical:path},openGraph:{title,description,url:path,type:'website',siteName:SITE.name,locale:'en_NG',images:[{url:image,width:1200,height:630,alt:SITE.name}]},twitter:{card:'summary_large_image',title,description,images:[image]}})
+export const crumbsLd=(items:[string,string][])=>({'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[['Home','/'],...items].map(([n,u],i)=>({'@type':'ListItem',position:i+1,name:n,item:SITE.url+(u==='/'?'':u)}))})
+export const faqLd=(f:{q:string;a:string}[])=>({'@context':'https://schema.org','@type':'FAQPage',mainEntity:f.map(i=>({'@type':'Question',name:i.q,acceptedAnswer:{'@type':'Answer',text:i.a}}))})

@@ -1,0 +1,2 @@
+import Estimator from '@/components/solar/Estimator';import {Reveal} from '@/components/motion/Reveal'
+export default function EstimatorSection(){return <section className="sec bg-mist"><div className="wrap"><Reveal><p className="eyebrow eyebrow-l">Solar system estimator</p><h2 className="h2 mb-4 max-w-3xl">Estimate the solar system your appliances need.</h2><p className="mb-10 max-w-[60ch] text-lg text-mute">List your appliances and get an indicative inverter, battery and panel size, with every assumption shown and editable.</p></Reveal><Estimator/></div></section>}

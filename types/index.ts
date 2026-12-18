@@ -1,0 +1,12 @@
+export type Cat='roof'|'inv'|'elec'|'eq'
+export type Photo={id:number;src:string;w:number;h:number;alt:string;cat:Cat}
+export type ProjectCategory='solar'|'electrical'|'gadgets'|'other'
+export type Project={slug:string;title:string;category:ProjectCategory;summary:string;description:string;services:string[];photos:number[];location?:string;date?:string}
+export type Product={slug:string;name:string;category:string;description:string;details:string[];image?:number;stock?:'gadgets'|'desk';price?:number|null;availability:'in_stock'|'enquire'|'out_of_stock';published:boolean}
+export type Testimonial={id:string;name:string;role?:string;quote:string;published:boolean}
+export type Post={slug:string;title:string;excerpt:string;category:string;date:string;readMins:number;image:number;body:string[]}
+export type Faq={q:string;a:string;group:string}
+export type SubmissionType='contact'|'quotation'|'gadget'
+export type SubmissionStatus='new'|'in_progress'|'quoted'|'closed'
+export type Submission={id:string;type:SubmissionType;status:SubmissionStatus;created_at:string;name:string;phone:string;email?:string;payload:Record<string,string>}
+export type Service={slug:string;n:string;icon:string;tagline:string;desc:string;h1:string;intro:string;cover:string[];benefits:string[];photos:number[];msg:string;faqs:Faq[];metaTitle:string;metaDesc:string}

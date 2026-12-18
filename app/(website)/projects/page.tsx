@@ -1,0 +1,6 @@
+import {meta} from '@/lib/seo';import {PROJECTS} from '@/lib/content';import {PHOTOS} from '@/lib/photos';import PageHero from '@/components/layout/PageHero';import ProjectBrowser from '@/components/projects/ProjectBrowser';import PhotoGallery from '@/components/projects/PhotoGallery';import Cta from '@/components/layout/Cta'
+export const metadata=meta('Projects | Solar & Electrical Installation Portfolio | Hightech Fusion Dynamic','Browse real solar panel, inverter, battery and electrical installation projects by Hightech Fusion Dynamic Nigerian LTD.','/projects')
+const order=[5,1,14,15,6,2,11,13,3,8,10,12,9,17,21,19,18,16,7,4,0,20]
+export default function Projects(){return <><PageHero h1="Our projects" lead="Real photographs from our solar installations, inverter and battery systems and electrical projects." bg={3} crumbs={[['Projects','/projects']]}/>
+ <section className="sec"><div className="wrap"><h2 className="h2 mb-8">Project portfolio</h2><ProjectBrowser projects={PROJECTS}/></div></section>
+ <section className="sec bg-navy text-white"><div className="wrap"><h2 className="h2 mb-3">Every photo, in one place</h2><p className="mb-10 max-w-[56ch] text-silver">All {PHOTOS.length} photographs from our work. Tap any image to enlarge it.</p><PhotoGallery dark filters photos={order.map(i=>PHOTOS[i])}/></div></section><Cta/></>}

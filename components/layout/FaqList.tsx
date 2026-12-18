@@ -1,0 +1,2 @@
+import {Accordion,AccordionContent,AccordionItem,AccordionTrigger} from '@/components/ui/accordion';import JsonLd from './JsonLd';import {faqLd} from '@/lib/seo'
+export default function FaqList({items,dark}:{items:{q:string;a:string}[];dark?:boolean}){return <div className={dark?'text-white':'text-ink'}><JsonLd data={faqLd(items)}/><Accordion type="single" collapsible>{items.map((f,i)=><AccordionItem key={f.q} value={`i${i}`}><AccordionTrigger>{f.q}</AccordionTrigger><AccordionContent>{f.a}</AccordionContent></AccordionItem>)}</Accordion></div>}
